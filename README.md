@@ -64,5 +64,150 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Pullwire is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://pullwire.dev/
+Pullwire provides a platform for secure, real‑time data integration and device connectivity across enterprise environments. It enables developers to access and manage IoT devices, data streams, and APIs through a unified interface, supporting modern authentication, webhooks, and robust rate‑limiting. The service focuses on reliability, scalability, and compliance, offering detailed documentation and developer tools to accelerate integration projects.
+
+**Areas:** Company · IoT · Data Integration · API Platform · Real-time
+
+## Pullwire on APIs.io
+
+Everything profiled for Pullwire is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pullwire-dev/](https://apis.io/providers/pullwire-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Pullwire Account API](https://apis.io/apis/pullwire-dev/pullwire-dev-account-api/) — Your org and credit balance
+- [Pullwire Datasets API](https://apis.io/apis/pullwire-dev/pullwire-dev-datasets-api/) — Stored results of large runs, downloadable for 30 days
+- [Pullwire Runs API](https://apis.io/apis/pullwire-dev/pullwire-dev-runs-api/) — Run a tool and fetch its results
+- [Pullwire Tools API](https://apis.io/apis/pullwire-dev/pullwire-dev-tools-api/) — The tool catalog
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Pullwire Agentic Access](https://apis.io/agentic-access/pullwire-dev/pullwire-dev-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [IndeedJobsInput](https://apis.io/schemas/pullwire-dev/pullwire-dev-indeed-jobs-input/)
+- [LinkedinJobsInput](https://apis.io/schemas/pullwire-dev/pullwire-dev-linkedin-jobs-input/)
+- [MapsLeadsInput](https://apis.io/schemas/pullwire-dev/pullwire-dev-maps-leads-input/)
+- [RedditInput](https://apis.io/schemas/pullwire-dev/pullwire-dev-reddit-input/)
+- [ScrapeInput](https://apis.io/schemas/pullwire-dev/pullwire-dev-scrape-input/)
+- [SerpInput](https://apis.io/schemas/pullwire-dev/pullwire-dev-serp-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Pullwire Dev Context](https://apis.io/jsonld/pullwire-dev/pullwire-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Pullwire API Rules](https://apis.io/rules/pullwire-dev/pullwire-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Pullwire Authentication](https://apis.io/security/pullwire-dev/pullwire-dev-authentication/)
+- [Pullwire Domain Security](https://apis.io/security/pullwire-dev/pullwire-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Pullwire Plans Pricing](https://apis.io/plans/pullwire-dev/pullwire-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://pullwire.dev/)
+- [Getting started](https://pullwire.dev/docs/quickstart)
+- [API reference](https://pullwire.dev/docs)
+- [Pricing](https://pullwire.dev/pricing)
+- [Terms of service](https://pullwire.dev/terms)
+- [Privacy policy](https://pullwire.dev/privacy)
+- [Status](https://pullwire.dev/status)
+
+## API Evangelist rating
+
+**Kin Score 54.2** — developing · rubric 0.47.0 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 63.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 36.5 |
+| Access clarity | 59.1 |
+
+**Agent readiness 51.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pullwire-dev/](https://apis.io/providers/pullwire-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Pullwire: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/pullwire-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
